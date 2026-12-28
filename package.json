@@ -1,0 +1,64 @@
+{
+  "name": "dsh-touchstone",
+  "version": "0.1.0",
+  "description": "试金石（Touchstone）：千锤百测 · 真金自现。面向 DeepSeek Harness 的测试插件。",
+  "author": "Azil",
+  "license": "MIT",
+  "homepage": "https://github.com/topoadmin/dsh-touchstone#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/topoadmin/dsh-touchstone"
+  },
+  "keywords": [
+    "dsh",
+    "touchstone",
+    "testing",
+    "测试",
+    "自愈",
+    "git"
+  ],
+  "icon": "./assets/icon.svg",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "locale/*.json",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "docs"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch"
+  },
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.5.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-tool"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

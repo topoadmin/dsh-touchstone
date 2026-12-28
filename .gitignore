@@ -1,0 +1,11 @@
+node_modules/
+*.tgz
+*.log
+.tmp/
+.env
+.env.*
+!.env.example
+.dsh-touchstone/
+secrets.local.json
+__pycache__/
+*.pyc

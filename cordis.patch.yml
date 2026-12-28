@@ -1,0 +1,7 @@
+# dsh-touchstone 组合包（bundle）的配置层。
+# 当 profile 的 dsh.profile.bundles 列出 dsh-touchstone 时，本层会被应用到插件树上。
+# 当前仅挂载一个占位插件行；后续业务工具、命令、技能说明都从 src/index.ts 注册。
+
+- insert:
+    - id: touchstone
+      name: dsh-touchstone

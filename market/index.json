@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Touchstone plugins",
+    "zh": "试金石插件源"
+  },
+  "description": {
+    "en": "Touchstone — Gold stands the test. Testing plugin source for DeepSeek Harness.",
+    "zh": "试金石 · 千锤百测 · 真金自现。面向 DeepSeek Harness 的测试插件源。"
+  },
+  "metadata": {
+    "categories": {
+      "testing": {
+        "title": {
+          "en": "Testing",
+          "zh": "测试"
+        }
+      }
+    },
+    "labels": {
+      "testing": {
+        "title": {
+          "en": "Testing",
+          "zh": "测试"
+        }
+      },
+      "git": {
+        "title": {
+          "en": "Git integration",
+          "zh": "Git 联动"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-touchstone",
+      "title": {
+        "en": "Touchstone",
+        "zh": "试金石"
+      },
+      "description": {
+        "en": "Manage test steps, run tests, review self-healing suggestions, and sync with Git changes in dsh.",
+        "zh": "在 dsh 中管理业务线测试步骤、运行测试、查看自愈建议，并与 Git 代码改动联动。"
+      },
+      "icon": "icons/touchstone.svg",
+      "author": "Azil",
+      "homepage": "https://github.com/topoadmin/dsh-touchstone#readme",
+      "repository": {
+        "url": "https://github.com/topoadmin/dsh-touchstone"
+      },
+      "metadata": {
+        "category": "testing",
+        "keywords": [
+          "dsh",
+          "touchstone",
+          "testing",
+          "测试",
+          "自愈",
+          "git"
+        ],
+        "labels": [
+          "testing",
+          "git"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798416000,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1 <0.5.0"
+          }
+        }
+      ]
+    }
+  ]
+}

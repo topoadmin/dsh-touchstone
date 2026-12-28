@@ -1,0 +1,11 @@
+# 原型验证用覆盖层：挂载离线 mock 模型适配器，并把默认模型指向 mock。
+# 启动时通过 --patch 传入，不改用户 profile。
+- insert:
+    - id: spike-mock-llm
+      name: 'D:/github/dsh-touchstone/spike/mock-llm.js'
+
+- id: agent-default-model
+  name: '@deepseek-ai/dsh-agent-default-model'
+  config:
+    provider: mock
+    model: mock-1
