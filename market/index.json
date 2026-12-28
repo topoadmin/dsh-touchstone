@@ -69,7 +69,9 @@
           "version": "0.1.0",
           "publishTimestamp": 1798416000,
           "source": {
-            "type": "npm"
+            "type": "git",
+            "url": "https://github.com/topoadmin/dsh-touchstone",
+            "commit": "a32c43605603620159c4b79502f0dde0536f8430"
           },
           "engines": {
             "dsh": ">=0.4.0-rc.1 <0.5.0"
